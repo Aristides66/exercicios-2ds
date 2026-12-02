@@ -8,7 +8,7 @@ Link das Salas: <a href="https://meet.google.com/cbk-trzb-svk" target="_blank">S
 | --- | --- | --- |
 | Segurança da Informação | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLScCcfVAqZUl1PR2xzs5snNcCw3AWbhK1RpbFNrpM9vXdDyDhQ/viewform?usp=preview) | [Link 2](https://docs.google.com/forms/d/e/1FAIpQLScCcfVAqZUl1PR2xzs5snNcCw3AWbhK1RpbFNrpM9vXdDyDhQ/viewform?usp=preview) |
 | Gestão de Startup II | [Link 1](https://forms.gle/abAdECbomzNaaFWS7) | [Link 2](https://forms.gle/H2M8bWPoAwVXRYnu7) |
-| Orientação à Objeto | Link 1 | Link 2 |
+| Orientação à Objeto | [Link 1] | Link 2 |
 | Sistemas Embarcados | Link 1 | Link 2 |
 | Rede de Computadores | Link 1 | Link 2 |
 
